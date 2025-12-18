@@ -1,0 +1,26 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: var(--header-bg);
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.theme-btn {
+  margin-right: 10px;
+  cursor: pointer;
+}
